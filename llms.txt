@@ -1,0 +1,46 @@
+# Little Apps for a Simpler Everyday
+
+> A curated collection of free, lightweight, browser-based micro-apps built by Piyush Chandak to make everyday tasks faster and easier.
+
+- **Website**: https://piyush-chandak.github.io/apps/
+- **Author**: Piyush Chandak (https://piyush-chandak.github.io/)
+- **Cost**: Free to use, no sign-up required
+
+## Apps Directory
+
+1. **CodeLab**
+   - Description: A simple workspace for coding experiments and snippets.
+   - URL: https://piyush-chandak.github.io/codelab/
+
+2. **Greet Share**
+   - Description: Create and share personalized greetings and wishes in seconds.
+   - URL: https://piyush-chandak.github.io/greet-share/
+
+3. **Gully Cricket**
+   - Description: A simple scoreboard for your gully cricket matches.
+   - URL: https://piyush-chandak.github.io/gully-cricket/
+
+4. **Loan Calculator**
+   - Description: Calculate EMIs, interest, repayment schedules and prepayments.
+   - URL: https://piyush-chandak.github.io/loan-calculator/
+
+5. **Splitwise**
+   - Description: Split group expenses effortlessly and track who owes whom.
+   - URL: https://piyush-chandak.github.io/splitwise/
+
+6. **TimeLock**
+   - Description: Precision timing game where your goal is to stop the timer at exactly the target duration without watching the clock.
+   - URL: https://piyush-chandak.github.io/timelock/
+
+7. **Trip Tracker**
+   - Description: Track your trips and keep your travel details organised.
+   - URL: https://piyush-chandak.github.io/trip-tracker/
+
+8. **VoicePad**
+   - Description: Capture your thoughts and notes with your voice.
+   - URL: https://piyush-chandak.github.io/voicepad/
+
+## Frequently Asked Questions
+
+- **Are these apps free?** Yes, all apps in Little Apps are free web applications that run directly in the browser.
+- **Can I suggest a new app?** Yes, visitors can submit new app ideas using the "Suggest an app" form at the bottom of https://piyush-chandak.github.io/apps/.

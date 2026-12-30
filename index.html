@@ -1,141 +1,443 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#ffffff">
-  <title>Little Apps for a Simpler Everyday</title>
+  <meta name="theme-color" content="#6366f1">
+  <title>Little Apps for a Simpler Everyday — Free Everyday Web Tools</title>
+  <meta name="description"
+    content="A curated collection of free, lightweight web apps by Piyush Chandak—including VoicePad, Loan Calculator, Splitwise, Trip Tracker, CodeLab, TimeLock, Greet Share, and Gully Cricket." />
+  <meta name="keywords"
+    content="little apps, free web apps, micro apps, VoicePad, Loan Calculator, Splitwise, Trip Tracker, CodeLab, TimeLock, Greet Share, Gully Cricket, Piyush Chandak" />
+  <meta name="author" content="Piyush Chandak" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <link rel="canonical" href="https://piyush-chandak.github.io/apps/" />
+  <link rel="alternate" type="text/plain" title="LLMs.txt" href="https://piyush-chandak.github.io/apps/llms.txt" />
+
+  <!-- Favicons & Manifest -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="apple-touch-icon" href="icon.png" />
+
+  <!-- Open Graph (SEO / Social) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Little Apps" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="Little Apps for a Simpler Everyday" />
+  <meta property="og:description"
+    content="A curated collection of small, focused web apps built to make daily tasks faster and easier." />
+  <meta property="og:url" content="https://piyush-chandak.github.io/apps/" />
+  <meta property="og:image" content="https://piyush-chandak.github.io/apps/icon.png" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Little Apps for a Simpler Everyday" />
+  <meta name="twitter:description"
+    content="A curated collection of small, focused web apps built to make daily tasks faster and easier." />
+  <meta name="twitter:image" content="https://piyush-chandak.github.io/apps/icon.png" />
+
+  <!-- Structured Data (SEO / AEO / GEO) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CollectionPage",
+        "name": "Little Apps for a Simpler Everyday",
+        "url": "https://piyush-chandak.github.io/apps/",
+        "description": "A curated collection of small, focused web apps built to make daily tasks faster and easier.",
+        "author": {
+          "@type": "Person",
+          "name": "Piyush Chandak",
+          "url": "https://piyush-chandak.github.io/"
+        },
+        "mainEntity": {
+          "@type": "ItemList",
+          "numberOfItems": 8,
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "item": {
+                "@type": "WebApplication",
+                "name": "CodeLab",
+                "description": "A simple workspace for coding experiments and snippets.",
+                "url": "https://piyush-chandak.github.io/codelab/",
+                "applicationCategory": "DeveloperApplication",
+                "operatingSystem": "Any",
+                "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "item": {
+                "@type": "WebApplication",
+                "name": "Greet Share",
+                "description": "Create and share personalized greetings and wishes in seconds.",
+                "url": "https://piyush-chandak.github.io/greet-share/",
+                "applicationCategory": "LifestyleApplication",
+                "operatingSystem": "Any",
+                "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "item": {
+                "@type": "WebApplication",
+                "name": "Gully Cricket",
+                "description": "A simple scoreboard for your gully cricket matches.",
+                "url": "https://piyush-chandak.github.io/gully-cricket/",
+                "applicationCategory": "SportsApplication",
+                "operatingSystem": "Any",
+                "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "item": {
+                "@type": "WebApplication",
+                "name": "Loan Calculator",
+                "description": "Calculate EMIs, interest, repayment schedules and prepayments.",
+                "url": "https://piyush-chandak.github.io/loan-calculator/",
+                "applicationCategory": "FinanceApplication",
+                "operatingSystem": "Any",
+                "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "item": {
+                "@type": "WebApplication",
+                "name": "Splitwise",
+                "description": "Split group expenses effortlessly and track who owes whom.",
+                "url": "https://piyush-chandak.github.io/splitwise/",
+                "applicationCategory": "FinanceApplication",
+                "operatingSystem": "Any",
+                "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 6,
+              "item": {
+                "@type": "WebApplication",
+                "name": "TimeLock",
+                "description": "Precision timing game where your goal is to stop the timer at exactly the target duration without watching the clock.",
+                "url": "https://piyush-chandak.github.io/timelock/",
+                "applicationCategory": "GameApplication",
+                "operatingSystem": "Any",
+                "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 7,
+              "item": {
+                "@type": "WebApplication",
+                "name": "Trip Tracker",
+                "description": "Track your trips and keep your travel details organised.",
+                "url": "https://piyush-chandak.github.io/trip-tracker/",
+                "applicationCategory": "TravelApplication",
+                "operatingSystem": "Any",
+                "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 8,
+              "item": {
+                "@type": "WebApplication",
+                "name": "VoicePad",
+                "description": "Capture your thoughts and notes with your voice.",
+                "url": "https://piyush-chandak.github.io/voicepad/",
+                "applicationCategory": "ProductivityApplication",
+                "operatingSystem": "Any",
+                "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is Little Apps?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Little Apps is a curated directory of free, lightweight browser-based micro-apps built by Piyush Chandak for everyday tasks such as voice notes, EMI calculations, trip tracking, expense splitting, and coding experiments."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are the apps in Little Apps free to use?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, all apps listed on Little Apps are free web applications that run directly in your browser without installation."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How can I suggest a new app idea?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Use the Suggest an app button at the bottom of the page to submit your name, contact email, and app idea description."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
-  <style>
-    body { font-family: 'DM Sans', sans-serif; }
-    h1, h2 { font-family: 'Manrope', sans-serif; }
-    .app-row { transition: background-color .18s ease; }
-    .app-row:hover { background: #f8f9fc; }
-  </style>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
 </head>
-<body class="min-h-screen bg-white text-slate-900 antialiased">
-  <main class="mx-auto max-w-4xl px-5 py-12 sm:px-8 sm:py-16">
-    <header class="mb-10 sm:mb-12">
-      <h1 class="max-w-2xl text-3xl font-extrabold leading-tight tracking-tight sm:text-4xl">
-        Little apps for a simpler everyday.
-      </h1>
-      <p class="mt-3 text-base leading-7 text-slate-500">
-        A collection of small, useful apps built to make everyday tasks easier.
-      </p>
+
+<body class="min-h-screen text-slate-900 antialiased selection:bg-indigo-200 selection:text-indigo-900">
+  <div class="mesh-bg" aria-hidden="true"></div>
+
+  <main class="mx-auto max-w-5xl px-5 py-10 sm:px-8 sm:py-14">
+    <!-- Hero Header -->
+    <header class="mb-5">
+      <div class="max-w-3xl">
+        <h1 class="mt-4 text-3xl font-extrabold leading-tight tracking-tight text-slate-900 sm:text-5xl">
+          Little apps for a
+          <div class="bg-gradient-to-r from-indigo-600 via-fuchsia-600 to-sky-600 bg-clip-text text-transparent">
+            simpler everyday.
+          </div>
+        </h1>
+        <p class="mt-3 text-base leading-7 text-slate-600 sm:text-lg">
+          A curated collection of small, focused web apps built to make daily tasks faster and easier.
+        </p>
+      </div>
     </header>
 
-    <section aria-labelledby="apps-heading">
-      <div class="mb-3 flex items-center justify-between">
-        <h2 id="apps-heading" class="text-lg font-bold">All apps</h2>
-        <span id="appCount" class="text-sm text-slate-400"></span>
+    <!-- Search Bar -->
+    <section aria-label="Search apps" class="mb-6">
+      <div class="relative">
+        <svg class="pointer-events-none absolute left-4 top-1/2 h-5 w-5 -translate-y-1/2 text-slate-400" fill="none"
+          viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round"
+            d="m21 21-4.35-4.35m0 0A7.5 7.5 0 1 0 6.05 6.05a7.5 7.5 0 0 0 10.6 10.6Z" />
+        </svg>
+        <input id="searchInput" type="search" placeholder="Search apps by name or description..." autocomplete="off"
+          aria-label="Search apps"
+          class="w-full rounded-2xl border border-white/80 bg-white/80 py-3.5 pl-12 pr-20 text-sm text-slate-900 shadow-sm backdrop-blur-md placeholder:text-slate-400 focus:border-indigo-400 focus:bg-white focus:outline-none focus:ring-4 focus:ring-indigo-500/15" />
+        <button type="button" id="clearSearchBtn" aria-label="Clear search"
+          class="hidden absolute right-3 top-1/2 -translate-y-1/2 rounded-lg bg-slate-100 px-2.5 py-1 text-xs font-semibold text-slate-600 hover:bg-slate-200">
+          Clear
+        </button>
+        <kbd id="searchShortcut"
+          class="pointer-events-none hidden sm:inline-flex absolute right-3.5 top-1/2 -translate-y-1/2 items-center rounded-md border border-slate-200 bg-slate-50 px-2 py-0.5 text-xs font-medium text-slate-400">/</kbd>
       </div>
-      <div id="appsList" class="divide-y divide-slate-100 border-y border-slate-100"></div>
     </section>
 
-    <footer class="mt-12 border-t border-slate-100 pt-6 text-sm text-slate-500">
-      Have an idea for a useful little app?
-      <a id="suggestLink" href="#" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 hover:text-indigo-700">Suggest an app ↗</a>
+    <!-- Apps Grid -->
+    <section aria-labelledby="apps-heading">
+      <h2 id="apps-heading" class="sr-only">All apps</h2>
+      <div id="appsList" class="grid grid-cols-1 gap-3 sm:grid-cols-2"></div>
+
+      <!-- Empty Search State -->
+      <div id="emptyState"
+        class="hidden rounded-3xl border border-white/80 bg-white/75 p-10 text-center shadow-sm backdrop-blur-md">
+        <div class="mx-auto flex h-12 w-12 items-center justify-center rounded-2xl bg-indigo-50 text-indigo-600">
+          <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round"
+              d="m21 21-4.35-4.35m0 0A7.5 7.5 0 1 0 6.05 6.05a7.5 7.5 0 0 0 10.6 10.6Z" />
+          </svg>
+        </div>
+        <h3 class="mt-4 text-base font-bold text-slate-900">No matching apps found</h3>
+        <p class="mt-1 text-sm text-slate-500">Try a different keyword or suggest a new app idea.</p>
+        <button type="button" id="emptyClearBtn"
+          class="mt-4 rounded-xl bg-indigo-50 px-4 py-2 text-sm font-semibold text-indigo-700 hover:bg-indigo-100">
+          Reset search
+        </button>
+      </div>
+    </section>
+
+    <!-- Footer CTA -->
+    <footer
+      class="mt-12 rounded-3xl border border-white/80 bg-white/70 p-6 shadow-sm backdrop-blur-md sm:flex sm:items-center sm:justify-between">
+      <div>
+        <p class="font-semibold text-slate-900">Have an idea for a useful little app?</p>
+        <p class="mt-0.5 text-sm text-slate-500">Send your suggestion and it goes straight to the idea backlog.</p>
+      </div>
+      <button type="button" id="footerSuggestBtn"
+        class="mt-4 inline-flex items-center gap-1.5 rounded-xl border border-indigo-200 bg-white px-4 py-2.5 text-sm font-semibold text-indigo-600 shadow-sm transition hover:border-indigo-300 hover:bg-indigo-50 sm:mt-0">
+        Suggest an app
+        <span aria-hidden="true">↗</span>
+      </button>
     </footer>
+
+    <!-- Credit Footer -->
+    <div class="mt-8 border-t border-slate-200/70 pt-6 text-center text-sm text-slate-500">
+      Handcrafted with
+      <svg class="heart-beat mx-1 inline-block h-4 w-4 align-text-bottom" viewBox="0 0 9 8" shape-rendering="crispEdges"
+        role="img" aria-label="love">
+        <!-- Dark outline -->
+        <path d="M1 0h2v1h1v1h1V1h1V0h2v1h1v3H8v1H7v1H6v1H5v1H4V7H3V6H2V5H1V4H0V1h1V0z" fill="#1e293b" />
+        <!-- Red fill -->
+        <path d="M1 1h2v1h1v1h1V2h1V1h2v3H7v1H6v1H5v1H4V6H3V5H2V4H1V1z" fill="#ef4444" />
+        <!-- Classic Minecraft highlight -->
+        <path d="M2 2h1v1H2V2z" fill="#ffffff" />
+      </svg>
+      by
+      <a href="https://piyush-chandak.github.io/" target="_blank" rel="noopener noreferrer"
+        class="font-semibold bg-gradient-to-r from-indigo-600 to-fuchsia-600 bg-clip-text text-transparent hover:underline">
+        Piyush
+      </a>
+    </div>
   </main>
 
+  <!-- Suggest App Modal -->
+  <div id="suggestModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4" role="dialog"
+    aria-modal="true" aria-labelledby="modalTitle">
+    <div id="modalBackdrop" class="modal-backdrop fixed inset-0 bg-slate-900/40 backdrop-blur-sm"></div>
+
+    <div class="modal-panel relative w-full max-w-lg rounded-3xl border border-white/80 bg-white p-6 shadow-2xl sm:p-8">
+      <div class="flex items-start justify-between gap-4">
+        <div>
+          <span class="inline-block rounded-full bg-indigo-50 px-3 py-1 text-xs font-semibold text-indigo-700">
+            New Idea
+          </span>
+          <h2 id="modalTitle" class="mt-2 text-xl font-extrabold text-slate-900">
+            Suggest an App
+          </h2>
+          <p class="mt-1 text-sm text-slate-500">
+            Tell us what little tool would make your day easier.
+          </p>
+        </div>
+        <button type="button" id="closeModalBtn" aria-label="Close modal"
+          class="rounded-xl p-2 text-slate-400 hover:bg-slate-100 hover:text-slate-600">
+          <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <form id="suggestForm" class="mt-6 space-y-4">
+        <!-- Honeypot field for bot protection -->
+        <div class="hidden" aria-hidden="true">
+          <label for="websiteTrap">Website</label>
+          <input id="websiteTrap" name="website" type="text" tabindex="-1" autocomplete="off" />
+        </div>
+
+        <div id="formStepFields" class="space-y-4">
+          <div>
+            <label for="userNameInput" class="block text-sm font-semibold text-slate-700">
+              Your Name <span class="text-rose-500">*</span>
+            </label>
+            <input id="userNameInput" name="userName" type="text" required minlength="2" maxlength="80"
+              placeholder="e.g. Alex"
+              class="mt-1.5 w-full rounded-xl border border-slate-200 bg-slate-50/70 px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-indigo-500 focus:bg-white focus:outline-none focus:ring-4 focus:ring-indigo-500/15" />
+          </div>
+
+          <div>
+            <label for="emailInput" class="block text-sm font-semibold text-slate-700">
+              Contact Email <span class="text-rose-500">*</span>
+            </label>
+            <input id="emailInput" name="email" type="email" required maxlength="120" placeholder="alex@example.com"
+              class="mt-1.5 w-full rounded-xl border border-slate-200 bg-slate-50/70 px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-indigo-500 focus:bg-white focus:outline-none focus:ring-4 focus:ring-indigo-500/15" />
+          </div>
+
+          <div>
+            <label for="appDescInput" class="block text-sm font-semibold text-slate-700">
+              App Idea / Description <span class="text-rose-500">*</span>
+            </label>
+            <textarea id="appDescInput" name="description" required minlength="10" rows="4" maxlength="1000"
+              placeholder="Describe the app you'd like to see and how it would help..."
+              class="mt-1.5 w-full rounded-xl border border-slate-200 bg-slate-50/70 px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-indigo-500 focus:bg-white focus:outline-none focus:ring-4 focus:ring-indigo-500/15"></textarea>
+          </div>
+
+          <div class="flex items-center justify-end gap-3 pt-2">
+            <button type="button" id="cancelModalBtn"
+              class="rounded-xl border border-slate-200 px-4 py-2.5 text-sm font-semibold text-slate-600 hover:bg-slate-50">
+              Cancel
+            </button>
+            <button type="button" id="reviewSuggestBtn"
+              class="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-indigo-600 to-violet-600 px-5 py-2.5 text-sm font-semibold text-white shadow-md shadow-indigo-500/20 transition hover:brightness-110">
+              Continue
+            </button>
+          </div>
+        </div>
+
+        <!-- Step 2: Confirmation Summary -->
+        <div id="formStepConfirm" class="hidden space-y-4">
+          <div class="rounded-2xl border border-indigo-100 bg-indigo-50/60 p-4 space-y-2.5 text-sm">
+            <p class="font-semibold text-indigo-900">Please confirm your details:</p>
+            <div>
+              <span class="text-xs font-semibold uppercase tracking-wide text-slate-500">Name</span>
+              <p id="confirmName" class="font-medium text-slate-900"></p>
+            </div>
+            <div>
+              <span class="text-xs font-semibold uppercase tracking-wide text-slate-500">Contact Email</span>
+              <p id="confirmEmail" class="font-medium text-slate-900"></p>
+            </div>
+            <div>
+              <span class="text-xs font-semibold uppercase tracking-wide text-slate-500">Description</span>
+              <p id="confirmDesc" class="whitespace-pre-wrap text-slate-700"></p>
+            </div>
+          </div>
+
+          <div id="formStatus" class="hidden rounded-xl px-4 py-3 text-sm font-medium"></div>
+
+          <div class="flex items-center justify-end gap-3 pt-2">
+            <button type="button" id="backToEditBtn"
+              class="rounded-xl border border-slate-200 px-4 py-2.5 text-sm font-semibold text-slate-600 hover:bg-slate-50">
+              Edit
+            </button>
+            <button type="submit" id="submitSuggestBtn"
+              class="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-indigo-600 to-violet-600 px-5 py-2.5 text-sm font-semibold text-white shadow-md shadow-indigo-500/20 transition hover:brightness-110 disabled:cursor-not-allowed disabled:opacity-60">
+              <span id="submitBtnText">Confirm &amp; Submit</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Step 3: Submitted Success -->
+        <div id="formStepSuccess" class="hidden py-4 text-center space-y-3">
+          <div class="mx-auto flex h-12 w-12 items-center justify-center rounded-2xl bg-emerald-100 text-emerald-700">
+            <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-bold text-slate-900">Suggestion Submitted!</h3>
+          <p class="text-sm text-slate-500">
+            Thanks for sharing your idea. We've logged it and will soon work on it.
+          </p>
+          <div class="pt-2">
+            <button type="button" id="doneSuccessBtn"
+              class="rounded-xl bg-indigo-600 px-5 py-2.5 text-sm font-semibold text-white shadow-md shadow-indigo-500/20 hover:bg-indigo-700">
+              Done
+            </button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-FV1KFFW8WB"></script>
   <script>
-    // Add future apps to this array. The list is generated automatically.
-    const APPS = [
-      {
-        name: "VoicePad",
-        description: "Capture your thoughts and notes with your voice.",
-        url: "https://piyush-chandak.github.io/voicepad/",
-        icon: "🎙️"
-      },
-      {
-        name: "Loan Calculator",
-        description: "Calculate EMIs, interest, repayment schedules and prepayments.",
-        url: "https://piyush-chandak.github.io/loan-calculator",
-        icon: "🧮"
-      },
-      {
-        name: "Trip Tracker",
-        description: "Track your trips and keep your travel details organised.",
-        url: "https://piyush-chandak.github.io/trip-tracker",
-        icon: "🧭"
-      },
-      {
-        name: "CodeLab",
-        description: "A simple workspace for coding experiments and snippets.",
-        url: "https://piyush-chandak.github.io/codelab",
-        icon: "💻"
-      },
-      {
-        name: "Gully Cricket",
-        description: "A simple scoreboard for your gully cricket matches.",
-        url: "https://piyush-chandak.github.io/gully-cricket/",
-        icon: "🏏"
-      },
-      {
-        name: "TimeLock",
-        description: "Precision timing game where your goal is to stop the timer at exactly the target duration without watching the clock.",
-        url: "https://piyush-chandak.github.io/timelock/",
-        icon: "⏱️"
-      }
-    ];
-
-    // Paste your Google Form responder link here.
-    const GOOGLE_FORM_URL = "https://forms.gle/REPLACE_WITH_YOUR_FORM_ID";
-
-    const list = document.getElementById("appsList");
-
-    function escapeHtml(value) {
-      return String(value ?? "").replace(/[&<>"']/g, char => ({
-        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#039;"
-      })[char]);
-    }
-
-    function safeUrl(value) {
-      try {
-        const url = new URL(value);
-        return ["https:", "http:"].includes(url.protocol) ? url.href : "#";
-      } catch {
-        return "#";
-      }
-    }
-
-    list.innerHTML = APPS.map(app => {
-      const url = safeUrl(app.url);
-      return `
-        <article class="app-row flex items-center gap-4 px-2 py-5 sm:gap-5 sm:px-3">
-          <div class="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-slate-100 text-3xl sm:h-16 sm:w-16">
-            ${escapeHtml(app.icon || "✨")}
-          </div>
-          <div class="min-w-0 flex-1">
-            <h3 class="font-bold text-slate-900">${escapeHtml(app.name)}</h3>
-            <p class="mt-1 text-sm leading-6 text-slate-500">${escapeHtml(app.description)}</p>
-          </div>
-          <a
-            href="${url}"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Open ${escapeHtml(app.name)}"
-            class="shrink-0 rounded-full border border-slate-200 px-4 py-2 text-sm font-semibold text-indigo-600 hover:border-indigo-200 hover:bg-indigo-50 ${url === "#" ? "pointer-events-none opacity-40" : ""}"
-          >Open</a>
-        </article>
-      `;
-    }).join("");
-
-    document.getElementById("appCount").textContent = `${APPS.length} apps`;
-
-    const suggestLink = document.getElementById("suggestLink");
-    if (GOOGLE_FORM_URL && !GOOGLE_FORM_URL.includes("REPLACE_WITH")) {
-      suggestLink.href = GOOGLE_FORM_URL;
-    } else {
-      suggestLink.href = "https://docs.google.com/forms/";
-      suggestLink.addEventListener("click", event => {
-        event.preventDefault();
-        alert("Add your Google Form URL in the GOOGLE_FORM_URL constant.");
-      });
-    }
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-FV1KFFW8WB');
   </script>
+
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4918045934567366"
+    crossorigin="anonymous"></script>
 </body>
+
 </html>
